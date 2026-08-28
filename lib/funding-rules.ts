@@ -21,12 +21,11 @@ export interface DateRange {
 // EXAMPLE placeholder dates — replace with real Princeton academic calendar
 // dates for the current semester before relying on this in production.
 export const ACADEMIC_BREAKS: DateRange[] = [
-  { start: "2026-10-10", end: "2026-10-13", label: "Fall Break" },
-  { start: "2026-11-25", end: "2026-11-29", label: "Thanksgiving Break" },
-  { start: "2027-01-10", end: "2027-02-01", label: "Winter Break / Intersession" },
-  { start: "2027-03-06", end: "2027-03-14", label: "Spring Break" },
+  { start: "2026-10-17", end: "2026-10-25", label: "Fall Recess" },
+  { start: "2026-11-25", end: "2026-11-29", label: "Thanksgiving Recess" },
+  { start: "2026-12-23", end: "2027-01-24", label: "Winter Break / Intersession" },
+  { start: "2027-03-06", end: "2027-03-14", label: "Spring Recess" },
 ];
-
 const DAY_MS = 24 * 60 * 60 * 1000;
 
 function toUTCDate(dateStr: string): Date {
